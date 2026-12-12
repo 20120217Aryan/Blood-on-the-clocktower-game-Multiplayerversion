@@ -1,0 +1,4 @@
+const {execFile}=require('node:child_process');const os=require('node:os');
+const port=Number(process.env.PORT||8080),url='http://localhost:'+port;
+function open(){if(process.platform==='win32')execFile('cmd.exe',['/d','/c','start','',url],{windowsHide:true},()=>{});console.log('God: '+url);for(const list of Object.values(os.networkInterfaces()))for(const n of list||[])if(n.family==='IPv4'&&!n.internal&&!n.address.startsWith('172.'))console.log('Player address: http://'+n.address+':'+port);console.log('Keep this window open while playing. Press Ctrl+C to stop.');}
+(async()=>{try{let r=await fetch(url+'/api/health',{signal:AbortSignal.timeout(1000)});if(r.ok&&(await r.json()).ok){console.log('A Clocktower server is already running.');open();return}}catch{}const {server}=require('./server.cjs');server.listen(port,'0.0.0.0',open)})().catch(e=>{console.error(e);process.exitCode=1});

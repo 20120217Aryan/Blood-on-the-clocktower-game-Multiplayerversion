@@ -1,0 +1,8 @@
+node_modules/
+multiplayer/data/
+.env
+.env.*
+*.log
+*.pem
+.DS_Store
+Thumbs.db

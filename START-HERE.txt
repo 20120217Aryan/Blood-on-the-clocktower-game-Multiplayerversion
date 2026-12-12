@@ -1,0 +1,32 @@
+CLOCKTOWER — ORIGINAL GRIMOIRE WITH ONLINE OVERLAYS
+
+Extract the ZIP. Run START-MULTIPLAYER.cmd with Node.js 22+ installed.
+Keep the terminal open. Open http://localhost:8080 (or /grimoire).
+
+The ORIGINAL grimoire is the main page. The bottom-left controls open overlays:
+- Online room: create/join, role bag, invite, God controls and night choices.
+- My role: your private assigned character and ability.
+- Chat: public town chat, player DMs and private messages with God.
+- Voting: current ballot and player votes.
+Close the overlay to return to the same board. No iframe or page change is used.
+The J shortcut opens the room overlay.
+
+Players joining the room appear directly on the ORIGINAL board. God sees actual
+roles; players see only their own shown role until God reveals the cast.
+God's native character and life-status edits sync to the server. Seat swaps and
+moves sync to the room. Use the room invite to add players; local Add/Remove
+controls cannot add or remove online accounts. Original reminders remain local
+to God. Online nominations and votes are available in the room/voting overlays.
+
+Before anyone joins, configure the role bag under Online room. Share the displayed
+player invite with friends on the same Wi-Fi. Never send them a localhost link.
+Roles are drawn randomly on join. God manages phases, abilities and executions.
+After finishing, God can reveal all roles to the players.
+
+If using a previous version: stop the old server with Ctrl+C, extract this ZIP
+into a NEW folder, start its CMD, then refresh the browser with Ctrl+F5.
+Room credentials are saved per browser and website address. Do not clear storage.
+Existing server data can be preserved by copying multiplayer/data while stopped.
+
+Different-network play still requires public HTTPS Node hosting with persistent
+storage at multiplayer/data and PUBLIC_URL set. No public hosting is included.

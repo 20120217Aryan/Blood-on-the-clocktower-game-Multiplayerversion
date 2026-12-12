@@ -1,0 +1,1 @@
+{"name":"clocktower-rooms","private":true,"scripts":{"start":"node server.cjs","test":"node test.cjs","test:client":"node client.test.cjs"},"engines":{"node":">=22"},"devDependencies":{"jsdom":"^27.0.0"}}

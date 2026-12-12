@@ -1,0 +1,31 @@
+1. Install Node.js 22+ if needed. Double-click START-MULTIPLAYER.cmd.
+2. Keep that terminal open. Visit http://localhost:8080 on the host laptop.
+3. Choose Create room as God. Share the displayed player link with your friends.
+4. Friends on the same Wi-Fi open that link and enter their names.
+5. Assign Actual role and Shown role for each player, then set the phase to Day
+   or Night. Lock joining when everyone has arrived.
+6. Players receive their own shown role, can nominate and vote during the day,
+   and choose up to three private targets at night. God resolves ability effects,
+   special rules, executions and game outcomes manually.
+7. Messages supports Town square, Ask God privately, and private player chats.
+   God can reply by choosing the player's name. Private player DMs stay private
+   from other clients, including God. The server operator can read stored data.
+8. Refresh is safe. Resume saved room restores access after closing a tab, on
+   the same browser and the SAME website address. Do not clear browser storage.
+
+The game server must keep running. ChatGPT's temporary runtime is not permanent
+hosting. If the page refuses connection, run START-MULTIPLAYER.cmd yourself.
+
+Phones must use the displayed host address, never localhost. If the page loads
+on the laptop but not a phone, check they share Wi-Fi. The existing network or
+firewall may block incoming connections; campus/guest Wi-Fi may isolate devices.
+The app cannot override these network restrictions.
+
+For players on DIFFERENT networks, a public HTTPS Node host is still required.
+Deploy this folder or Dockerfile to your chosen host, attach persistent storage
+to /app/multiplayer/data and set PUBLIC_URL to the deployed HTTPS URL. The invite
+will then use that public URL. No public deployment has been performed here.
+
+The original grimoire remains at /grimoire with all original client tools.
+It is separate from the room state. The multiplayer God controls are the source
+of truth for player roles, life status, choices and ballots.

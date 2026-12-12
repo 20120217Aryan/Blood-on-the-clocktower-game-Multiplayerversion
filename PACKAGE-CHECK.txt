@@ -1,0 +1,2 @@
+PASS: freshly extracted ZIP starts its Node server; 14 routes/actions verified, including theme, character assets, original grimoire, room creation, immediate random roles and hidden-role responses. No npm install needed for the server.
+Not tested: native visual rendering, another physical device or public HTTPS hosting.
